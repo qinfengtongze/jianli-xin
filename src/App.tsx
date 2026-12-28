@@ -1008,7 +1008,7 @@ export default function App() {
           </div>
 
           {/* Mobile Horizontal Carousel / Desktop 6-Column 9:16 Video Cards Layout */}
-          <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:grid lg:grid-cols-6 lg:gap-3 xl:gap-4 lg:overflow-visible lg:pb-0">
+          <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-6 lg:gap-3 xl:gap-4 lg:overflow-visible lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {[
               {
                 id: 'feed-1',
@@ -1060,10 +1060,10 @@ export default function App() {
                 rel="noreferrer"
                 whileHover={{ y: -8, scale: 1.02 }}
                 transition={{ duration: 0.3 }}
-                className="group relative shrink-0 w-[60vw] sm:w-[220px] snap-center lg:w-auto lg:shrink rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
+                className="group relative flex-none shrink-0 w-[230px] min-w-[230px] sm:w-[220px] sm:min-w-[220px] snap-center lg:w-auto lg:min-w-0 lg:flex-initial rounded-2xl sm:rounded-3xl border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
               >
                 {/* 9:16 Vertical Video Screen Frame */}
-                <div className="relative w-full aspect-[9/16] overflow-hidden bg-slate-950">
+                <div className="relative w-full aspect-[9/16] rounded-2xl sm:rounded-3xl overflow-hidden bg-slate-950">
                   {/* Video Thumbnail Cover */}
                   <img
                     src={video.cover}
