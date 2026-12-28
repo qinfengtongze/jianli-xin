@@ -697,45 +697,45 @@ export default function App() {
             <p className="text-slate-500 text-sm">深谙长视频、短视频分发机制与用户高留存心智，每一项成就皆是实实在在的硬核交付结果。</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 sm:gap-8">
-            <div className="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all group relative overflow-hidden">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 lg:gap-8">
+            <div className="p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 bg-blue-500/5 rounded-full blur-2xl pointer-events-none group-hover:bg-blue-500/10 transition-colors"></div>
-              <div className="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 mb-6 shadow-sm">
-                <Flame size={24} />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 mb-3.5 sm:mb-6 shadow-sm">
+                <Flame className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
-              <span className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight block">1.5亿+</span>
-              <span className="text-sm font-bold text-slate-700 block mt-2">全网累计总播放量</span>
-              <p className="text-xs text-slate-500 mt-2 leading-relaxed">主导、联合及独立编导策划的视频作品全网总分发流量过亿，极具大众传播裂变力。</p>
+              <span className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight block">1.5亿+</span>
+              <span className="text-xs sm:text-sm font-bold text-slate-700 block mt-1.5 sm:mt-2">全网累计总播放量</span>
+              <p className="text-[11px] sm:text-xs text-slate-500 mt-1.5 sm:mt-2 leading-relaxed">主导、联合及独立编导策划的视频作品全网总分发流量过亿，极具大众传播裂变力。</p>
             </div>
 
-            <div className="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-300 hover:shadow-md transition-all group relative overflow-hidden">
+            <div className="p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-300 hover:shadow-md transition-all group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-500/5 rounded-full blur-2xl pointer-events-none group-hover:bg-indigo-500/10 transition-colors"></div>
-              <div className="w-12 h-12 rounded-2xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 mb-6 shadow-sm">
-                <Users size={24} />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 mb-3.5 sm:mb-6 shadow-sm">
+                <Users className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
-              <span className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight block">500万+</span>
-              <span className="text-sm font-bold text-slate-700 block mt-2">单支视频最高播放量</span>
-              <p className="text-xs text-slate-500 mt-2 leading-relaxed">独立主策划的超级单品视频一经发出即破圈爆发，快速积累大量死忠粉与平台热推。</p>
+              <span className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight block">500万+</span>
+              <span className="text-xs sm:text-sm font-bold text-slate-700 block mt-1.5 sm:mt-2">单支视频最高播放量</span>
+              <p className="text-[11px] sm:text-xs text-slate-500 mt-1.5 sm:mt-2 leading-relaxed">独立主策划的超级单品视频一经发出即破圈爆发，快速积累大量死忠粉与平台热推。</p>
             </div>
 
-            <div className="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-amber-400/30 hover:shadow-md transition-all group relative overflow-hidden">
+            <div className="p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-amber-400/30 hover:shadow-md transition-all group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 bg-amber-500/5 rounded-full blur-2xl pointer-events-none group-hover:bg-amber-500/10 transition-colors"></div>
-              <div className="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-6 shadow-sm">
-                <Award size={24} />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-3.5 sm:mb-6 shadow-sm">
+                <Award className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
-              <span className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight block">Top 56</span>
-              <span className="text-sm font-bold text-slate-700 block mt-2">B站全站排行榜最高席位</span>
-              <p className="text-xs text-slate-500 mt-2 leading-relaxed">打造的作品冲破圈层限制，与顶级大V同台竞争，多次登上全站热门综合排行榜高位。</p>
+              <span className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight block">Top 56</span>
+              <span className="text-xs sm:text-sm font-bold text-slate-700 block mt-1.5 sm:mt-2">B站全站排行榜最高席位</span>
+              <p className="text-[11px] sm:text-xs text-slate-500 mt-1.5 sm:mt-2 leading-relaxed">打造的作品冲破圈层限制，与顶级大V同台竞争，多次登上全站热门综合排行榜高位。</p>
             </div>
 
-            <div className="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-400/30 hover:shadow-md transition-all group relative overflow-hidden">
+            <div className="p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-400/30 hover:shadow-md transition-all group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 bg-emerald-500/5 rounded-full blur-2xl pointer-events-none group-hover:bg-emerald-500/10 transition-colors"></div>
-              <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 mb-6 shadow-sm">
-                <Tv size={24} />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 mb-3.5 sm:mb-6 shadow-sm">
+                <Tv className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
-              <span className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight block">10+</span>
-              <span className="text-sm font-bold text-slate-700 block mt-2">百万播放级硬核爆款</span>
-              <p className="text-xs text-slate-500 mt-2 leading-relaxed">非偶然性爆款，多品类（科技、办公、智能硬核、吐槽）均能维持高频百万级别播放交付。</p>
+              <span className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight block">10+</span>
+              <span className="text-xs sm:text-sm font-bold text-slate-700 block mt-1.5 sm:mt-2">百万播放级硬核爆款</span>
+              <p className="text-[11px] sm:text-xs text-slate-500 mt-1.5 sm:mt-2 leading-relaxed">非偶然性爆款，多品类（科技、办公、智能硬核、吐槽）均能维持高频百万级别播放交付。</p>
             </div>
           </div>
         </div>
@@ -797,27 +797,27 @@ export default function App() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
             
             {/* Account 1 */}
             <a 
               href="https://space.bilibili.com/2114609207" 
               target="_blank" 
               rel="noreferrer"
-              className="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
+              className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
             >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between">
-                  <span className="px-3 py-1 text-[10px] font-mono font-bold uppercase rounded-md bg-blue-50 text-blue-600 border border-blue-200/50">
+              <div className="space-y-2.5 sm:space-y-4">
+                <div className="flex items-center justify-between gap-1">
+                  <span className="px-2 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-mono font-bold uppercase rounded-md bg-blue-50 text-blue-600 border border-blue-200/50 whitespace-nowrap">
                     Bilibili 核心 A
                   </span>
-                  <ExternalLink size={14} className="text-slate-400 group-hover:text-blue-600 transition-colors" />
+                  <ExternalLink size={13} className="text-slate-400 group-hover:text-blue-600 transition-colors shrink-0" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-lg font-bold text-slate-800 group-hover:text-blue-600 transition-colors">村上智慧树 (独立主导)</h3>
-                  <p className="text-xs text-slate-500 font-mono">从 0 快速孵化至 12万 粉丝</p>
+                  <h3 className="text-sm sm:text-lg font-bold text-slate-800 group-hover:text-blue-600 transition-colors leading-snug">村上智慧树 (独立主导)</h3>
+                  <p className="text-[11px] sm:text-xs text-slate-500 font-mono">从 0 快速孵化至 12万 粉丝</p>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed line-clamp-4 sm:line-clamp-none">
                   主导高商业化自媒体账号。通过场景设计和产品差异化策划，每月稳定承接大厂数码/智能硬件多项商业合作。
                 </p>
               </div>
@@ -828,20 +828,20 @@ export default function App() {
               href="https://space.bilibili.com/1587843464" 
               target="_blank" 
               rel="noreferrer"
-              className="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
+              className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
             >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between">
-                  <span className="px-3 py-1 text-[10px] font-mono font-bold uppercase rounded-md bg-blue-50 text-blue-600 border border-blue-200/50">
+              <div className="space-y-2.5 sm:space-y-4">
+                <div className="flex items-center justify-between gap-1">
+                  <span className="px-2 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-mono font-bold uppercase rounded-md bg-blue-50 text-blue-600 border border-blue-200/50 whitespace-nowrap">
                     Bilibili 核心 B
                   </span>
-                  <ExternalLink size={14} className="text-slate-400 group-hover:text-blue-600 transition-colors" />
+                  <ExternalLink size={13} className="text-slate-400 group-hover:text-blue-600 transition-colors shrink-0" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-lg font-bold text-slate-800 group-hover:text-blue-600 transition-colors">硬核数码 (独立主导)</h3>
-                  <p className="text-xs text-slate-500 font-mono">从 0 精准累积至 7万+ 粉丝</p>
+                  <h3 className="text-sm sm:text-lg font-bold text-slate-800 group-hover:text-blue-600 transition-colors leading-snug">硬核数码 (独立主导)</h3>
+                  <p className="text-[11px] sm:text-xs text-slate-500 font-mono">从 0 精准累积至 7万+ 粉丝</p>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed line-clamp-4 sm:line-clamp-none">
                   独立全面运营高技术厚度、犀利独到的数码评测阵地，多期精品视频突破行业常规点击，屡次登上全站热门。
                 </p>
               </div>
@@ -852,20 +852,20 @@ export default function App() {
               href="https://v.douyin.com/x2AtTiIDEWk/" 
               target="_blank" 
               rel="noreferrer"
-              className="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
+              className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
             >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between">
-                  <span className="px-3 py-1 text-[10px] font-mono font-bold uppercase rounded-md bg-indigo-50 text-indigo-600 border border-indigo-200/50">
+              <div className="space-y-2.5 sm:space-y-4">
+                <div className="flex items-center justify-between gap-1">
+                  <span className="px-2 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-mono font-bold uppercase rounded-md bg-indigo-50 text-indigo-600 border border-indigo-200/50 whitespace-nowrap">
                     抖音科技垂直
                   </span>
-                  <ExternalLink size={14} className="text-slate-400 group-hover:text-indigo-600 transition-colors" />
+                  <ExternalLink size={13} className="text-slate-400 group-hover:text-indigo-600 transition-colors shrink-0" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">50W 粉丝垂类大号</h3>
-                  <p className="text-xs text-slate-500 font-mono">核心视频内容主策划</p>
+                  <h3 className="text-sm sm:text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors leading-snug">50W 粉丝垂类大号</h3>
+                  <p className="text-[11px] sm:text-xs text-slate-500 font-mono">核心视频内容主策划</p>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed line-clamp-4 sm:line-clamp-none">
                   负责千万级话题下科技生活向核心视频的选题、脚本拆解与节奏导演，在快节奏语境中精准实现高带货转化。
                 </p>
               </div>
@@ -876,20 +876,20 @@ export default function App() {
               href="https://v.douyin.com/OiaaI6LkGvA/" 
               target="_blank" 
               rel="noreferrer"
-              className="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
+              className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-50 border border-slate-200 hover:border-indigo-400 hover:shadow-md hover:-translate-y-1 transition-all group flex flex-col justify-between shadow-sm"
             >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between">
-                  <span className="px-3 py-1 text-[10px] font-mono font-bold uppercase rounded-md bg-indigo-50 text-indigo-600 border border-indigo-200/50">
+              <div className="space-y-2.5 sm:space-y-4">
+                <div className="flex items-center justify-between gap-1">
+                  <span className="px-2 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[10px] font-mono font-bold uppercase rounded-md bg-indigo-50 text-indigo-600 border border-indigo-200/50 whitespace-nowrap">
                     抖音百万个人IP
                   </span>
-                  <ExternalLink size={14} className="text-slate-400 group-hover:text-indigo-600 transition-colors" />
+                  <ExternalLink size={13} className="text-slate-400 group-hover:text-indigo-600 transition-colors shrink-0" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">120W 粉丝头部大咖</h3>
-                  <p className="text-xs text-slate-500 font-mono">商业短视频内容总顾问</p>
+                  <h3 className="text-sm sm:text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors leading-snug">120W 粉丝头部大咖</h3>
+                  <p className="text-[11px] sm:text-xs text-slate-500 font-mono">商业短视频内容总顾问</p>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed line-clamp-4 sm:line-clamp-none">
                   主导及指点该头部大卡核心商单的创意视觉，擅长提炼品牌核心痛点，用电影级质感赋能高溢价商单交付。
                 </p>
               </div>
@@ -1294,15 +1294,15 @@ export default function App() {
                         exit={{ opacity: 0, scale: 0.95 }}
                         transition={{ duration: 0.3, delay: idx * 0.05 }}
                         key={work.id}
-                        className="group rounded-3xl p-6 bg-slate-50 border border-slate-200 cursor-pointer hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all flex flex-col justify-between shadow-sm"
+                        className={`group rounded-2xl sm:rounded-3xl ${isCommOrNarr ? 'p-5 sm:p-6 flex-none shrink-0 w-[290px] min-w-[290px] snap-center md:w-auto md:min-w-0 md:flex-initial' : 'p-3 sm:p-6'} bg-slate-50 border border-slate-200 cursor-pointer hover:border-blue-400 hover:shadow-md hover:-translate-y-1 transition-all flex flex-col justify-between shadow-sm`}
                       >
-                        <div className="space-y-4">
+                        <div className={isCommOrNarr ? "space-y-4" : "space-y-2.5 sm:space-y-4"}>
                           {/* Top Platform & Category Header */}
-                          <div className="flex items-center justify-between">
-                            <span className="text-[10px] font-mono tracking-widest uppercase text-slate-500 font-semibold">
+                          <div className="flex items-center justify-between gap-1">
+                            <span className="text-[9px] sm:text-[10px] font-mono tracking-wider sm:tracking-widest uppercase text-slate-500 font-semibold truncate">
                               {work.platform} / {work.tag}
                             </span>
-                            <span className={`px-2.5 py-1 text-[10px] rounded-md font-bold border bg-white border-slate-200 ${work.accentText}`}>
+                            <span className={`${isCommOrNarr ? 'inline-flex' : 'hidden sm:inline-flex'} px-2.5 py-1 text-[10px] rounded-md font-bold border bg-white border-slate-200 whitespace-nowrap shrink-0 ${work.accentText}`}>
                               {cat.id === 'commercial' ? '品牌商单' : cat.id === 'narrative' ? '非遗人文' : '爆款成就'}
                             </span>
                           </div>
@@ -1402,9 +1402,9 @@ export default function App() {
 
                                 {/* Metric Tag Pill */}
                                 {work.metric && (
-                                  <div className="absolute top-3 right-3 px-3 py-1.5 rounded-full bg-slate-950/90 backdrop-blur-md border border-amber-400/60 text-white shadow-xl flex items-center space-x-1.5 z-10">
-                                    <Flame size={14} className="text-amber-400 fill-amber-400 animate-pulse" />
-                                    <span className="text-xs sm:text-sm font-black font-mono tracking-tight text-amber-300 drop-shadow-md">
+                                  <div className="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-0.5 sm:px-3 sm:py-1.5 rounded-full bg-slate-950/90 backdrop-blur-md border border-amber-400/60 text-white shadow-xl flex items-center space-x-1 sm:space-x-1.5 z-10">
+                                    <Flame className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400 fill-amber-400 animate-pulse" />
+                                    <span className="text-[10px] sm:text-sm font-black font-mono tracking-tight text-amber-300 drop-shadow-md">
                                       {work.metric}
                                     </span>
                                   </div>
@@ -1414,34 +1414,34 @@ export default function App() {
                           )}
 
                           {/* Title */}
-                          <h3 className="text-base font-bold text-slate-800 group-hover:text-blue-600 transition-colors leading-snug">
+                          <h3 className={`${isCommOrNarr ? 'text-base' : 'text-xs sm:text-base line-clamp-2'} font-bold text-slate-800 group-hover:text-blue-600 transition-colors leading-snug`}>
                             {work.title}
                           </h3>
 
                           {/* Prominent Play Count Highlight Badge */}
                           {work.metric && (
-                            <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-rose-500/10 border border-amber-300/80 shadow-2xs">
-                              <Flame size={15} className="text-amber-500 fill-amber-500 shrink-0" />
-                              <span className="text-xs font-bold text-amber-800/90">热度曝光：</span>
-                              <span className="text-xs sm:text-sm font-black font-mono tracking-tight text-amber-600 font-extrabold">
+                            <div className={`inline-flex items-center ${isCommOrNarr ? 'space-x-2 px-3 py-1.5' : 'space-x-1 sm:space-x-2 px-2 py-1 sm:px-3 sm:py-1.5'} rounded-xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-rose-500/10 border border-amber-300/80 shadow-2xs`}>
+                              <Flame className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-500 fill-amber-500 shrink-0" />
+                              <span className={`${isCommOrNarr ? 'inline' : 'hidden sm:inline'} text-xs font-bold text-amber-800/90`}>热度曝光：</span>
+                              <span className={`${isCommOrNarr ? 'text-xs sm:text-sm' : 'text-[10px] sm:text-sm'} font-black font-mono tracking-tight text-amber-600 font-extrabold`}>
                                 {work.metric}
                               </span>
                             </div>
                           )}
 
                           {/* Paragraph */}
-                          <p className="text-xs text-slate-500 leading-relaxed line-clamp-3">
+                          <p className={`${isCommOrNarr ? 'text-xs line-clamp-3' : 'text-[11px] sm:text-xs line-clamp-2 sm:line-clamp-3'} text-slate-500 leading-relaxed`}>
                             {work.description}
                           </p>
                         </div>
 
                         {/* Bottom details and link trigger */}
-                        <div className="pt-6 mt-6 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500 font-mono">
-                          <span className="flex items-center space-x-1 text-slate-400">
+                        <div className={`${isCommOrNarr ? 'pt-5 mt-5' : 'pt-2.5 mt-2.5 sm:pt-6 sm:mt-6'} border-t border-slate-200 flex items-center justify-between text-xs text-slate-500 font-mono`}>
+                          <span className={`${isCommOrNarr ? 'flex' : 'hidden sm:flex'} items-center space-x-1 text-slate-400`}>
                             <ExternalLink size={12} />
                             <span className="text-slate-500">{work.platform} 视频直达</span>
                           </span>
-                          <span className="text-blue-600 group-hover:underline flex items-center space-x-1 text-[11px] font-bold">
+                          <span className="text-blue-600 group-hover:underline flex items-center space-x-1 text-[10px] sm:text-[11px] font-bold ml-auto sm:ml-0">
                             <span>立即观看</span>
                             <ChevronRight size={12} />
                           </span>
@@ -1451,23 +1451,24 @@ export default function App() {
 
                     if (cat.id === 'commercial') {
                       return (
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-                          <AnimatePresence mode="popLayout">
-                            {catWorks.map((work, idx) => (
-                              <motion.a
-                                layout
-                                href={work.url}
-                                target="_blank"
-                                rel="noreferrer"
-                                initial={{ opacity: 0, y: 15 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                exit={{ opacity: 0, scale: 0.95 }}
-                                transition={{ duration: 0.3, delay: idx * 0.05 }}
-                                key={work.id}
-                                className="group relative rounded-2xl sm:rounded-3xl overflow-hidden bg-slate-900 border border-slate-800 hover:border-blue-500 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between cursor-pointer"
-                              >
-                                {/* Unified 16:9 Cover Layout */}
-                                <div className="relative w-full aspect-video overflow-hidden bg-slate-950 flex items-center justify-center">
+                        <div>
+                          <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                            <AnimatePresence mode="popLayout">
+                              {catWorks.map((work, idx) => (
+                                <motion.a
+                                  layout
+                                  href={work.url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  initial={{ opacity: 0, y: 15 }}
+                                  animate={{ opacity: 1, y: 0 }}
+                                  exit={{ opacity: 0, scale: 0.95 }}
+                                  transition={{ duration: 0.3, delay: idx * 0.05 }}
+                                  key={work.id}
+                                  className="group relative flex-none shrink-0 w-[290px] min-w-[290px] snap-center md:w-auto md:min-w-0 md:flex-initial rounded-2xl sm:rounded-3xl bg-slate-900 border border-slate-800 hover:border-blue-500 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between cursor-pointer"
+                                >
+                                  {/* Unified 16:9 Cover Layout */}
+                                  <div className="relative w-full aspect-video rounded-t-2xl sm:rounded-t-3xl overflow-hidden bg-slate-950 flex items-center justify-center">
                                   {work.isVertical ? (
                                     <>
                                       {/* Soft blurred ambient dark background for vertical short video */}
@@ -1525,8 +1526,8 @@ export default function App() {
                                 </div>
 
                                 {/* Concise Description Body */}
-                                <div className="p-5 flex-1 flex flex-col justify-between space-y-4 bg-slate-900 border-t border-slate-800/80">
-                                  <p className="text-sm text-slate-300 leading-relaxed">
+                                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 sm:space-y-4 bg-slate-900 rounded-b-2xl sm:rounded-b-3xl border-t border-slate-800/80">
+                                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3 sm:line-clamp-none">
                                     {work.description}
                                   </p>
                                   <div className="pt-3 border-t border-slate-800 flex items-center justify-between text-xs font-mono">
@@ -1542,6 +1543,12 @@ export default function App() {
                               </motion.a>
                             ))}
                           </AnimatePresence>
+                          </div>
+                          <p className="mt-3 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 md:hidden">
+                            <span>←</span>
+                            <span>左右滑动浏览全部 {catWorks.length} 个商单案例</span>
+                            <span>→</span>
+                          </p>
                         </div>
                       );
                     }
@@ -1552,8 +1559,8 @@ export default function App() {
 
                       return (
                         <div className="space-y-12">
-                          {/* 9 Bilibili Viral Works Grid - 3 Columns Responsive */}
-                          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                          {/* Bilibili Viral Works Grid - 2 Cols Mobile / 3 Cols Desktop */}
+                          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 lg:gap-8">
                             <AnimatePresence mode="popLayout">
                               {biliWorks.map((work, idx) => (
                                 <motion.a
@@ -1566,7 +1573,7 @@ export default function App() {
                                   exit={{ opacity: 0, scale: 0.95 }}
                                   transition={{ duration: 0.3, delay: idx * 0.05 }}
                                   key={work.id}
-                                  className="group relative rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-xs hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer"
+                                  className="group relative rounded-xl sm:rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-xs hover:shadow-xl hover:border-blue-500 hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer"
                                 >
                                   {/* Unified Cover Aspect Ratio */}
                                   <div className="relative w-full aspect-[16/10] overflow-hidden bg-slate-950">
@@ -1579,32 +1586,32 @@ export default function App() {
 
                                     {/* Center Play Button on Hover */}
                                     <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                      <div className="w-12 h-12 rounded-full bg-blue-600/90 text-white flex items-center justify-center shadow-lg backdrop-blur-sm transform scale-90 group-hover:scale-100 transition-transform">
+                                      <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-600/90 text-white flex items-center justify-center shadow-lg backdrop-blur-sm transform scale-90 group-hover:scale-100 transition-transform">
                                         <Play size={18} className="fill-current ml-0.5" />
                                       </div>
                                     </div>
 
                                     {/* Bottom Dark Gradient Overlay with Title, Key Data & Link */}
-                                    <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/70 to-transparent pt-12 pb-3.5 px-4 flex flex-col justify-end pointer-events-none">
+                                    <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-slate-950/95 via-slate-950/70 to-transparent pt-7 pb-2 px-2.5 sm:pt-12 sm:pb-3.5 sm:px-4 flex flex-col justify-end pointer-events-none">
                                       {/* Key Data / Honor / Topic Tag */}
                                       {(work.metric || work.tag) && (
-                                        <div className="mb-1.5 flex items-center">
-                                          <span className="px-2 py-0.5 rounded-md text-[11px] font-bold font-mono tracking-tight bg-blue-500/25 border border-blue-400/40 text-blue-200 shadow-xs flex items-center gap-1">
+                                        <div className="mb-1 sm:mb-1.5 flex items-center">
+                                          <span className="px-1.5 py-0.5 sm:px-2 rounded-md text-[9px] sm:text-[11px] font-bold font-mono tracking-tight bg-blue-500/25 border border-blue-400/40 text-blue-200 shadow-xs flex items-center gap-0.5 sm:gap-1 whitespace-nowrap">
                                             {work.metric?.includes('播放') || work.metric?.includes('Top') ? (
-                                              <Flame size={12} className="text-amber-400 fill-amber-400" />
+                                              <Flame className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-400 fill-amber-400 shrink-0" />
                                             ) : null}
                                             <span>{work.metric || work.tag}</span>
                                           </span>
                                         </div>
                                       )}
 
-                                      {/* Title (max 2 lines) */}
-                                      <h3 className="text-white text-sm sm:text-base font-bold line-clamp-2 leading-snug drop-shadow-sm group-hover:text-blue-300 transition-colors">
+                                      {/* Title (1 line mobile, max 2 lines desktop) */}
+                                      <h3 className="text-white text-[11px] sm:text-sm md:text-base font-bold line-clamp-1 sm:line-clamp-2 leading-snug drop-shadow-sm group-hover:text-blue-300 transition-colors">
                                         {work.title}
                                       </h3>
 
-                                      {/* Minimalist Action Link */}
-                                      <div className="mt-2 pt-2 border-t border-white/10 flex items-center justify-end text-xs font-mono">
+                                      {/* Minimalist Action Link (hidden on small mobile to avoid covering thumbnail) */}
+                                      <div className="hidden sm:flex mt-2 pt-2 border-t border-white/10 items-center justify-end text-xs font-mono">
                                         <span className="text-blue-400 font-semibold group-hover:underline flex items-center gap-1">
                                           <span>观看视频 &rarr;</span>
                                         </span>
@@ -1616,7 +1623,7 @@ export default function App() {
                             </AnimatePresence>
                           </div>
 
-                          {/* Douyin Video Screenshots Grid - 4 Columns */}
+                          {/* Douyin Video Screenshots Grid - 2 Cols Mobile / 4 Cols Desktop */}
                           {douyinWorks.length > 0 && (
                             <div className="space-y-4">
                               <div className="flex items-center space-x-3 pt-2">
@@ -1625,7 +1632,7 @@ export default function App() {
                                 </span>
                                 <div className="h-px flex-1 bg-slate-200"></div>
                               </div>
-                              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-8">
                                 <AnimatePresence mode="popLayout">
                                   {douyinWorks.map((work, idx) => renderWorkCard(work, idx + biliWorks.length))}
                                 </AnimatePresence>
@@ -1665,12 +1672,25 @@ export default function App() {
                     }
 
                     if (imageWorks.length > 0) {
-                      const gridClasses = cat.id === 'narrative'
-                        ? "grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl"
-                        : "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8";
+                      if (cat.id === 'narrative') {
+                        return (
+                          <div>
+                            <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:pb-0 md:max-w-5xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                              <AnimatePresence mode="popLayout">
+                                {imageWorks.map((work, idx) => renderWorkCard(work, idx))}
+                              </AnimatePresence>
+                            </div>
+                            <p className="mt-3 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 md:hidden">
+                              <span>←</span>
+                              <span>左右滑动浏览全部 {imageWorks.length} 个人文案例</span>
+                              <span>→</span>
+                            </p>
+                          </div>
+                        );
+                      }
 
                       return (
-                        <div className={gridClasses}>
+                        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-8">
                           <AnimatePresence mode="popLayout">
                             {imageWorks.map((work, idx) => renderWorkCard(work, idx))}
                           </AnimatePresence>
@@ -1706,7 +1726,7 @@ export default function App() {
           </div>
 
           {/* Raw images grid of the six screenshots with hover magnification effect */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             <motion.img 
               whileHover={{ scale: 1.05, y: -4 }}
               transition={{ duration: 0.2 }}
