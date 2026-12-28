@@ -989,9 +989,6 @@ export default function App() {
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight flex items-center gap-3">
                 <span>信息流短视频</span>
-                <span className="text-xs sm:text-sm font-normal px-3 py-1 rounded-full bg-white/10 text-slate-300 font-mono">
-                  5大核心垂直样片
-                </span>
               </h2>
               <p className="text-slate-400 text-sm max-w-2xl leading-relaxed">
                 深谙信息流分发算法与黄金前3秒完播逻辑，融汇电影级美术布光与紧凑痛点脚本，赋能高点击、高转化爆款商业交付。
@@ -1010,8 +1007,8 @@ export default function App() {
             </a>
           </div>
 
-          {/* 5-Column High-End 9:16 Mobile Video Cards Layout */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6">
+          {/* Mobile Horizontal Carousel / Desktop 6-Column 9:16 Video Cards Layout */}
+          <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:grid lg:grid-cols-6 lg:gap-3 xl:gap-4 lg:overflow-visible lg:pb-0">
             {[
               {
                 id: 'feed-1',
@@ -1047,6 +1044,13 @@ export default function App() {
                 title: '游戏耳机2',
                 url: 'https://my.feishu.cn/file/WqCeb85EIobUjBxxia7cWHCnnjd?from=from_copylink',
                 tagColor: 'bg-blue-500/20 text-blue-300 border-blue-500/30'
+              },
+              {
+                id: 'feed-6',
+                cover: '/video-cover-06.jpg',
+                title: '半入耳耳机',
+                url: 'https://my.feishu.cn/file/UugIbeXf2ohaixxkjc0cBZ3HnCh?from=from_copylink',
+                tagColor: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30'
               }
             ].map((video, idx) => (
               <motion.a
@@ -1056,7 +1060,7 @@ export default function App() {
                 rel="noreferrer"
                 whileHover={{ y: -8, scale: 1.02 }}
                 transition={{ duration: 0.3 }}
-                className="group relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
+                className="group relative shrink-0 w-[60vw] sm:w-[220px] snap-center lg:w-auto lg:shrink rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
               >
                 {/* 9:16 Vertical Video Screen Frame */}
                 <div className="relative w-full aspect-[9/16] overflow-hidden bg-slate-950">
@@ -1069,11 +1073,11 @@ export default function App() {
                   />
 
                   {/* Top Floating Pill Badges */}
-                  <div className="absolute top-3 left-3 right-3 flex items-center justify-between z-20 pointer-events-none">
-                    <span className={`px-2.5 py-1 rounded-full text-[10px] font-bold border backdrop-blur-md ${video.tagColor}`}>
+                  <div className="absolute top-2.5 left-2.5 right-2.5 xl:top-3 xl:left-3 xl:right-3 flex items-center justify-between gap-1 z-20 pointer-events-none">
+                    <span className={`px-2 py-0.5 xl:px-2.5 xl:py-1 rounded-full text-[10px] font-bold border backdrop-blur-md whitespace-nowrap ${video.tagColor}`}>
                       {video.title}
                     </span>
-                    <span className="px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-[10px] text-slate-300 font-mono border border-white/10 flex items-center gap-1">
+                    <span className="flex lg:hidden xl:flex px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-[10px] text-slate-300 font-mono border border-white/10 items-center gap-1 whitespace-nowrap shrink-0">
                       <span>飞书</span>
                       <ExternalLink size={10} />
                     </span>
@@ -1081,8 +1085,8 @@ export default function App() {
 
                   {/* Center Play Button Overlay on Hover */}
                   <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
-                    <div className="w-14 h-14 rounded-full bg-black/60 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-2xl group-hover:bg-blue-600 group-hover:border-blue-400 group-hover:scale-110 group-hover:shadow-blue-500/40 transition-all duration-300">
-                      <Play size={20} className="fill-current ml-1" />
+                    <div className="w-12 h-12 xl:w-14 xl:h-14 rounded-full bg-black/60 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-2xl group-hover:bg-blue-600 group-hover:border-blue-400 group-hover:scale-110 group-hover:shadow-blue-500/40 transition-all duration-300">
+                      <Play size={18} className="fill-current ml-1 xl:w-5 xl:h-5" />
                     </div>
                   </div>
 
@@ -1100,6 +1104,13 @@ export default function App() {
               </motion.a>
             ))}
           </div>
+
+          {/* Subtle Mobile Swipe Cue */}
+          <p className="mt-4 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 lg:hidden">
+            <span>←</span>
+            <span>左右滑动浏览全部 6 个样片</span>
+            <span>→</span>
+          </p>
         </div>
       </section>
 
