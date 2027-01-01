@@ -1011,14 +1011,14 @@ export default function App() {
                 {
                   id: 'feed-10',
                   cover: '/video-cover-10.jpg',
-                  title: '迪士尼授权耳机',
+                  title: '户外小清新',
                   url: 'https://my.feishu.cn/file/NtfnbqKmTooa6SxRJqFc1PB96Ag?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-pink-200 border-pink-400/50'
                 },
                 {
                   id: 'feed-7',
                   cover: '/video-cover-07.jpg',
-                  title: '复古穿搭创意',
+                  title: '时尚穿搭开头',
                   url: 'https://my.feishu.cn/file/TAj7bhN6EoAmS0xDhIPcm4gI6ze?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-orange-200 border-orange-400/50'
                 },
@@ -1039,21 +1039,21 @@ export default function App() {
                 {
                   id: 'feed-5',
                   cover: '/video-cover-05.jpg',
-                  title: '开学季穿搭',
+                  title: '耳机配饰',
                   url: 'https://my.feishu.cn/file/H8PKbdafVodlKex0sd8c4KOqnvg?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-amber-200 border-amber-400/50'
                 },
                 {
                   id: 'feed-8',
                   cover: '/video-cover-08.jpg',
-                  title: '触控切歌演示',
+                  title: 'Ai 降噪开头',
                   url: 'https://my.feishu.cn/file/OB4CbItXNoIrfZxnEoac5JuO6Lc?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-rose-200 border-rose-400/50'
                 },
                 {
                   id: 'feed-9',
                   cover: '/video-cover-09.jpg',
-                  title: '山水 SX03 耳机',
+                  title: '科普风开头',
                   url: 'https://my.feishu.cn/file/Igs9b5IZHoH0z5xufDCc10Cx6bh?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-indigo-200 border-indigo-400/50'
                 },
@@ -1067,7 +1067,7 @@ export default function App() {
                 {
                   id: 'feed-4',
                   cover: '/video-cover-04.png',
-                  title: '耳机户外展示',
+                  title: '耳机户外',
                   url: 'https://my.feishu.cn/file/JSqubLjHEoTwDMxMWlbcSR7lnRe?from=from_copylink',
                   tagColor: 'bg-slate-950/70 text-emerald-200 border-emerald-400/50'
                 },
