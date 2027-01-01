@@ -1004,129 +1004,138 @@ export default function App() {
             </a>
           </div>
 
-          {/* Mobile Horizontal Carousel / Desktop Centered 5+4 Wrap Layout */}
-          <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 lg:flex-wrap lg:justify-center lg:overflow-visible lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {[
-              {
-                id: 'feed-1',
-                cover: '/video-cover-01.png',
-                title: '迪士尼联名耳机',
-                url: 'https://my.feishu.cn/file/Me1ebzns0od7HWx1sLZc5CojnHg?from=from_copylink',
-                tagColor: 'bg-sky-500/20 text-sky-300 border-sky-500/30'
-              },
-              {
-                id: 'feed-2',
-                cover: '/video-cover-02.png',
-                title: '游戏耳机',
-                url: 'https://my.feishu.cn/file/R63HbGTWAoIQHvxMnCecmqsVnYb?from=from_copylink',
-                tagColor: 'bg-purple-500/20 text-purple-300 border-purple-500/30'
-              },
-              {
-                id: 'feed-3',
-                cover: '/video-cover-03.png',
-                title: '头戴耳机',
-                url: 'https://my.feishu.cn/file/BEPpbHqZGoxxXfxjPNmcDhRJnOd?from=from_copylink',
-                tagColor: 'bg-amber-500/20 text-amber-300 border-amber-500/30'
-              },
-              {
-                id: 'feed-4',
-                cover: '/video-cover-04.png',
-                title: '耳机户外展示',
-                url: 'https://my.feishu.cn/file/JSqubLjHEoTwDMxMWlbcSR7lnRe?from=from_copylink',
-                tagColor: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30'
-              },
-              {
-                id: 'feed-5',
-                cover: '/video-cover-05.png',
-                title: '游戏耳机2',
-                url: 'https://my.feishu.cn/file/WqCeb85EIobUjBxxia7cWHCnnjd?from=from_copylink',
-                tagColor: 'bg-blue-500/20 text-blue-300 border-blue-500/30'
-              },
-              {
-                id: 'feed-6',
-                cover: '/video-cover-06.jpg',
-                title: '半入耳耳机',
-                url: 'https://my.feishu.cn/file/UugIbeXf2ohaixxkjc0cBZ3HnCh?from=from_copylink',
-                tagColor: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30'
-              },
-              {
-                id: 'feed-7',
-                cover: '/video-cover-07.jpg',
-                title: '复古穿搭创意',
-                url: 'https://my.feishu.cn/file/TAj7bhN6EoAmS0xDhIPcm4gI6ze?from=from_copylink',
-                tagColor: 'bg-orange-500/20 text-orange-300 border-orange-500/30'
-              },
-              {
-                id: 'feed-8',
-                cover: '/video-cover-08.jpg',
-                title: '触控切歌演示',
-                url: 'https://my.feishu.cn/file/OB4CbItXNoIrfZxnEoac5JuO6Lc?from=from_copylink',
-                tagColor: 'bg-rose-500/20 text-rose-300 border-rose-500/30'
-              },
-              {
-                id: 'feed-9',
-                cover: '/video-cover-09.jpg',
-                title: '山水 SX03 耳机',
-                url: 'https://my.feishu.cn/file/Igs9b5IZHoH0z5xufDCc10Cx6bh?from=from_copylink',
-                tagColor: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/30'
-              }
-            ].map((video, idx) => (
-              <motion.a
-                key={video.id}
-                href={video.url}
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -8, scale: 1.02 }}
-                transition={{ duration: 0.3 }}
-                className="group relative flex-none shrink-0 w-[230px] min-w-[230px] sm:w-[220px] sm:min-w-[220px] snap-center lg:w-[calc((100%-65px)/5)] lg:min-w-0 lg:flex-initial rounded-2xl sm:rounded-3xl border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
-              >
-                {/* 9:16 Vertical Video Screen Frame */}
-                <div className="relative w-full aspect-[9/16] rounded-2xl sm:rounded-3xl overflow-hidden bg-slate-950">
-                  {/* Video Thumbnail Cover */}
-                  <img
-                    src={video.cover}
-                    alt={video.title}
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                  />
+          {/* Mobile 2-Row Horizontal Scroll Grid / Desktop 5x2 Full Grid */}
+          <div className="overflow-x-auto overflow-y-hidden snap-x snap-mandatory pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 lg:overflow-visible lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div className="grid grid-cols-5 gap-3 w-max lg:w-full lg:gap-4">
+              {[
+                {
+                  id: 'feed-10',
+                  cover: '/video-cover-10.jpg',
+                  title: '迪士尼授权耳机',
+                  url: 'https://my.feishu.cn/file/NtfnbqKmTooa6SxRJqFc1PB96Ag?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-pink-200 border-pink-400/50'
+                },
+                {
+                  id: 'feed-7',
+                  cover: '/video-cover-07.jpg',
+                  title: '复古穿搭创意',
+                  url: 'https://my.feishu.cn/file/TAj7bhN6EoAmS0xDhIPcm4gI6ze?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-orange-200 border-orange-400/50'
+                },
+                {
+                  id: 'feed-1',
+                  cover: '/video-cover-01.png',
+                  title: '迪士尼联名耳机',
+                  url: 'https://my.feishu.cn/file/Me1ebzns0od7HWx1sLZc5CojnHg?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-sky-200 border-sky-400/50'
+                },
+                {
+                  id: 'feed-2',
+                  cover: '/video-cover-02.png',
+                  title: '游戏耳机',
+                  url: 'https://my.feishu.cn/file/R63HbGTWAoIQHvxMnCecmqsVnYb?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-purple-200 border-purple-400/50'
+                },
+                {
+                  id: 'feed-5',
+                  cover: '/video-cover-05.jpg',
+                  title: '开学季穿搭',
+                  url: 'https://my.feishu.cn/file/H8PKbdafVodlKex0sd8c4KOqnvg?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-amber-200 border-amber-400/50'
+                },
+                {
+                  id: 'feed-8',
+                  cover: '/video-cover-08.jpg',
+                  title: '触控切歌演示',
+                  url: 'https://my.feishu.cn/file/OB4CbItXNoIrfZxnEoac5JuO6Lc?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-rose-200 border-rose-400/50'
+                },
+                {
+                  id: 'feed-9',
+                  cover: '/video-cover-09.jpg',
+                  title: '山水 SX03 耳机',
+                  url: 'https://my.feishu.cn/file/Igs9b5IZHoH0z5xufDCc10Cx6bh?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-indigo-200 border-indigo-400/50'
+                },
+                {
+                  id: 'feed-3',
+                  cover: '/video-cover-03.png',
+                  title: '头戴耳机',
+                  url: 'https://my.feishu.cn/file/BEPpbHqZGoxxXfxjPNmcDhRJnOd?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-yellow-200 border-yellow-400/50'
+                },
+                {
+                  id: 'feed-4',
+                  cover: '/video-cover-04.png',
+                  title: '耳机户外展示',
+                  url: 'https://my.feishu.cn/file/JSqubLjHEoTwDMxMWlbcSR7lnRe?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-emerald-200 border-emerald-400/50'
+                },
+                {
+                  id: 'feed-6',
+                  cover: '/video-cover-06.jpg',
+                  title: '半入耳耳机',
+                  url: 'https://my.feishu.cn/file/UugIbeXf2ohaixxkjc0cBZ3HnCh?from=from_copylink',
+                  tagColor: 'bg-slate-950/70 text-cyan-200 border-cyan-400/50'
+                }
+              ].map((video) => (
+                <motion.a
+                  key={video.id}
+                  href={video.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  whileHover={{ y: -8, scale: 1.02 }}
+                  transition={{ duration: 0.3 }}
+                  className="group relative w-[156px] sm:w-[176px] lg:w-auto snap-start rounded-2xl sm:rounded-3xl border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
+                >
+                  {/* 9:16 Vertical Video Screen Frame */}
+                  <div className="relative w-full aspect-[9/16] rounded-2xl sm:rounded-3xl overflow-hidden bg-slate-950">
+                    {/* Video Thumbnail Cover */}
+                    <img
+                      src={video.cover}
+                      alt={video.title}
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    />
 
-                  {/* Top Floating Pill Badges */}
-                  <div className="absolute top-2.5 left-2.5 right-2.5 xl:top-3 xl:left-3 xl:right-3 flex items-center justify-between gap-1 z-20 pointer-events-none">
-                    <span className={`px-2 py-0.5 xl:px-2.5 xl:py-1 rounded-full text-[10px] font-bold border backdrop-blur-md whitespace-nowrap ${video.tagColor}`}>
-                      {video.title}
-                    </span>
-                    <span className="flex lg:hidden xl:flex px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-[10px] text-slate-300 font-mono border border-white/10 items-center gap-1 whitespace-nowrap shrink-0">
-                      <span>飞书</span>
-                      <ExternalLink size={10} />
-                    </span>
-                  </div>
+                    {/* Top Floating Pill Badges */}
+                    <div className="absolute top-2 left-2 right-2 sm:top-2.5 sm:left-2.5 sm:right-2.5 xl:top-3 xl:left-3 xl:right-3 flex items-center justify-between gap-1 z-20 pointer-events-none">
+                      <span className={`px-2 py-0.5 xl:px-2.5 xl:py-1 rounded-full text-[10px] font-bold border backdrop-blur-md whitespace-nowrap shadow-sm ${video.tagColor}`}>
+                        {video.title}
+                      </span>
+                      <span className="hidden sm:flex lg:hidden xl:flex px-2 py-0.5 rounded-full bg-slate-950/70 backdrop-blur-md text-[10px] text-slate-200 font-mono border border-white/15 items-center gap-1 whitespace-nowrap shrink-0">
+                        <span>飞书</span>
+                        <ExternalLink size={10} />
+                      </span>
+                    </div>
 
-                  {/* Center Play Button Overlay on Hover */}
-                  <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
-                    <div className="w-12 h-12 xl:w-14 xl:h-14 rounded-full bg-black/60 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-2xl group-hover:bg-blue-600 group-hover:border-blue-400 group-hover:scale-110 group-hover:shadow-blue-500/40 transition-all duration-300">
-                      <Play size={18} className="fill-current ml-1 xl:w-5 xl:h-5" />
+                    {/* Center Play Button Overlay */}
+                    <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 xl:w-14 xl:h-14 rounded-full bg-black/60 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-2xl group-hover:bg-blue-600 group-hover:border-blue-400 group-hover:scale-110 group-hover:shadow-blue-500/40 transition-all duration-300">
+                        <Play size={16} className="fill-current ml-0.5 sm:ml-1 sm:w-[18px] sm:h-[18px] xl:w-5 xl:h-5" />
+                      </div>
+                    </div>
+
+                    {/* Clean Bottom Hover Cue */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none flex flex-col items-center justify-end pb-4 space-y-1">
+                      <span className="text-white text-xs font-bold drop-shadow-md">
+                        {video.title}
+                      </span>
+                      <span className="text-slate-200 text-[11px] font-medium flex items-center gap-1 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
+                        <span>点击播放飞书视频</span>
+                        <ExternalLink size={11} />
+                      </span>
                     </div>
                   </div>
-
-                  {/* Clean Bottom Hover Cue */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none flex flex-col items-center justify-end pb-4 space-y-1">
-                    <span className="text-white text-xs font-bold drop-shadow-md">
-                      {video.title}
-                    </span>
-                    <span className="text-slate-200 text-[11px] font-medium flex items-center gap-1 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20">
-                      <span>点击播放飞书视频</span>
-                      <ExternalLink size={11} />
-                    </span>
-                  </div>
-                </div>
-              </motion.a>
-            ))}
+                </motion.a>
+              ))}
+            </div>
           </div>
 
           {/* Subtle Mobile Swipe Cue */}
-          <p className="mt-4 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 lg:hidden">
+          <p className="mt-3 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 lg:hidden">
             <span>←</span>
-            <span>左右滑动浏览全部 9 个样片</span>
+            <span>左右滑动浏览全部 10 个样片</span>
             <span>→</span>
           </p>
         </div>
