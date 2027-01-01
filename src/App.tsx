@@ -413,7 +413,7 @@ export default function App() {
             <a href="#stats" className="hover:text-blue-600 transition-colors">核心数据</a>
             <a href="#brands" className="hover:text-blue-600 transition-colors">合作品牌</a>
             <a href="#accounts" className="hover:text-blue-600 transition-colors">账号矩阵</a>
-            <a href="#feed-videos" className="hover:text-blue-600 transition-colors">信息流短视频</a>
+            <a href="#feed-videos" className="hover:text-blue-600 transition-colors">品牌短视频</a>
             <a href="#works" className="hover:text-blue-600 transition-colors">作品集锦</a>
             <a href="#trust" className="hover:text-blue-600 transition-colors">粉丝信任</a>
             <a href="#experience" className="hover:text-blue-600 transition-colors">编导履历</a>
@@ -475,7 +475,7 @@ export default function App() {
                   onClick={() => setMobileMenuOpen(false)}
                   className="block text-base font-medium text-slate-700 hover:text-blue-600"
                 >
-                  信息流短视频
+                  品牌短视频
                 </a>
                 <a 
                   href="#works" 
@@ -972,7 +972,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* Commercial Feed Short Videos Section (信息流短视频) */}
+      {/* Brand Short Videos Section (品牌短视频) */}
       <section id="feed-videos" className="py-20 bg-slate-950 text-white relative overflow-hidden border-t border-slate-800">
         {/* Ambient background glows */}
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
@@ -985,14 +985,11 @@ export default function App() {
             <div className="space-y-3">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-mono font-semibold tracking-wider uppercase">
                 <Smartphone size={14} className="text-blue-400" />
-                <span>FEED COMMERCIALS · 9:16 VERTICAL</span>
+                <span>BRAND COMMERCIALS · 9:16 VERTICAL</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight flex items-center gap-3">
-                <span>信息流短视频</span>
+                <span>品牌短视频</span>
               </h2>
-              <p className="text-slate-400 text-sm max-w-2xl leading-relaxed">
-                深谙信息流分发算法与黄金前3秒完播逻辑，融汇电影级美术布光与紧凑痛点脚本，赋能高点击、高转化爆款商业交付。
-              </p>
             </div>
 
             {/* Feishu Wiki Header Link */}
@@ -1007,8 +1004,8 @@ export default function App() {
             </a>
           </div>
 
-          {/* Mobile Horizontal Carousel / Desktop 6-Column 9:16 Video Cards Layout */}
-          <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-6 lg:gap-3 xl:gap-4 lg:overflow-visible lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {/* Mobile Horizontal Carousel / Desktop Centered 5+4 Wrap Layout */}
+          <div className="flex flex-nowrap overflow-x-auto overflow-y-hidden snap-x snap-mandatory gap-4 pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 lg:flex-wrap lg:justify-center lg:overflow-visible lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {[
               {
                 id: 'feed-1',
@@ -1051,6 +1048,27 @@ export default function App() {
                 title: '半入耳耳机',
                 url: 'https://my.feishu.cn/file/UugIbeXf2ohaixxkjc0cBZ3HnCh?from=from_copylink',
                 tagColor: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30'
+              },
+              {
+                id: 'feed-7',
+                cover: '/video-cover-07.jpg',
+                title: '复古穿搭创意',
+                url: 'https://my.feishu.cn/file/TAj7bhN6EoAmS0xDhIPcm4gI6ze?from=from_copylink',
+                tagColor: 'bg-orange-500/20 text-orange-300 border-orange-500/30'
+              },
+              {
+                id: 'feed-8',
+                cover: '/video-cover-08.jpg',
+                title: '触控切歌演示',
+                url: 'https://my.feishu.cn/file/OB4CbItXNoIrfZxnEoac5JuO6Lc?from=from_copylink',
+                tagColor: 'bg-rose-500/20 text-rose-300 border-rose-500/30'
+              },
+              {
+                id: 'feed-9',
+                cover: '/video-cover-09.jpg',
+                title: '山水 SX03 耳机',
+                url: 'https://my.feishu.cn/file/Igs9b5IZHoH0z5xufDCc10Cx6bh?from=from_copylink',
+                tagColor: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/30'
               }
             ].map((video, idx) => (
               <motion.a
@@ -1060,7 +1078,7 @@ export default function App() {
                 rel="noreferrer"
                 whileHover={{ y: -8, scale: 1.02 }}
                 transition={{ duration: 0.3 }}
-                className="group relative flex-none shrink-0 w-[230px] min-w-[230px] sm:w-[220px] sm:min-w-[220px] snap-center lg:w-auto lg:min-w-0 lg:flex-initial rounded-2xl sm:rounded-3xl border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
+                className="group relative flex-none shrink-0 w-[230px] min-w-[230px] sm:w-[220px] sm:min-w-[220px] snap-center lg:w-[calc((100%-65px)/5)] lg:min-w-0 lg:flex-initial rounded-2xl sm:rounded-3xl border border-slate-800 bg-slate-900 shadow-xl hover:shadow-2xl hover:border-blue-500/50 flex flex-col cursor-pointer transition-all duration-300"
               >
                 {/* 9:16 Vertical Video Screen Frame */}
                 <div className="relative w-full aspect-[9/16] rounded-2xl sm:rounded-3xl overflow-hidden bg-slate-950">
@@ -1108,7 +1126,7 @@ export default function App() {
           {/* Subtle Mobile Swipe Cue */}
           <p className="mt-4 text-center text-xs text-slate-400 flex items-center justify-center gap-1.5 lg:hidden">
             <span>←</span>
-            <span>左右滑动浏览全部 6 个样片</span>
+            <span>左右滑动浏览全部 9 个样片</span>
             <span>→</span>
           </p>
         </div>
